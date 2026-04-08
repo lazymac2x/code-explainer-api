@@ -1,0 +1,6 @@
+name: code-explainer-api
+description: "코드 스니펫을 입력하면 자연어 설명, JSDoc/Python docstring, 복잡도 분석, 리팩터링 힌트를 즉시 반환"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
